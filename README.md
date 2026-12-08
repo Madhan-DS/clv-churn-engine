@@ -2,7 +2,7 @@
 
 A production-ready Marketing Science pipeline that transforms raw e-commerce transaction logs into **12-month Customer Lifetime Value (CLV) forecasts**, **real-time churn probabilities**, and **ready-to-sync retention audiences** for Meta Ads, Klaviyo, and WhatsApp CRM.
 
-**[Live Interactive Demo](#)** *(Replace `#` with your Streamlit Community Cloud URL)*
+**[Live Interactive Demo](https://clv-churn-engine.streamlit.app/)**
 
 ---
 
